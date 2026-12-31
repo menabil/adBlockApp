@@ -2,9 +2,7 @@
 
 A lightweight, privacy-first **Android Ad Blocker** powered by a **Local VPN + DNS filtering** engine. No root required, no external VPN routing, and no browsing history ever leaves your device.
 
-[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-2563EB?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/app-release.apk)
-
-> **Note:** Replace `YOUR_USERNAME/YOUR_REPO` above with your actual GitHub username and repository name after uploading `app-release.apk` to your latest GitHub Release.
+[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-2563EB?style=for-the-badge&logo=android&logoColor=white)](https://github.com/menabil/adBlockApp/releases/latest/download/app-release.apk)
 
 ---
 
@@ -42,8 +40,8 @@ A lightweight, privacy-first **Android Ad Blocker** powered by a **Local VPN + D
 
 ### Run Locally (Development)
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/menabil/adBlockApp.git
+cd adBlockApp
 npm install
 npx react-native run-android
 ```
@@ -80,6 +78,9 @@ node src/server.js
 ## Known Limitations
 - Local DNS filtering cannot reliably block 100% of first-party in-app or video ads (e.g., YouTube or Facebook feeds).
 - Apps using built-in DNS-over-HTTPS (DoH) or Android Private DNS can bypass local port 53 filtering.
+
+## Author
+- GitHub: [@menabil](https://github.com/menabil)
 
 ## License
 MIT
