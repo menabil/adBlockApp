@@ -1,0 +1,2 @@
+-keep class com.adblocker.vpn.** { *; }
+-keep class com.adblocker.bridge.** { *; }
